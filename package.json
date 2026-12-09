@@ -1,0 +1,21 @@
+{
+  "name": "ucce-sandbox",
+  "private": true,
+  "version": "1.0.0",
+  "description": "LAB teaching simulator for contact-center routing. Not a vendor product.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/engine.test.ts",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "check": "npm test && npm run build && node --experimental-strip-types --test tests/open-bundle.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.1"
+  }
+}
