@@ -1,6 +1,6 @@
 LAB · UCCE Sandbox is a teaching simulator for contact-center routing.
 
-**Live demo:** https://cyphermonkeylabs.github.io/ucce-sandbox/  
+**Live demo:** https://cyphermonkeylabs.com/ucce-sandbox/  
 **Source:** https://github.com/CypherMonkeyLabs/ucce-sandbox  
 **License:** MIT
 
